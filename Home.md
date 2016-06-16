@@ -7,5 +7,6 @@ UNM materials
 
 Concerns
 * Putting the option final doesn't produce red border boxes. I also don't see red border boxes on the example.
+  * Apparently the red box requirement changed. Might be nice to double check still.
 * In the documentation they use "unmeereport.cls" in the example they use "eeceTR.cls"
 
